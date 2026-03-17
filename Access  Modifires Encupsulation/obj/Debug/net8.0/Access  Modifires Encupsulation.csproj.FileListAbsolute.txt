@@ -1,0 +1,17 @@
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\Access  Modifires Encupsulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\Access  Modifires Encupsulation.AssemblyInfoInputs.cache
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\Access  Modifires Encupsulation.AssemblyInfo.cs
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\Access  Modifires Encupsulation.csproj.CoreCompileInputs.cache
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\bin\Debug\net8.0\Access  Modifires Encupsulation.exe
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\bin\Debug\net8.0\Access  Modifires Encupsulation.deps.json
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\bin\Debug\net8.0\Access  Modifires Encupsulation.runtimeconfig.json
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\bin\Debug\net8.0\Access  Modifires Encupsulation.dll
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\bin\Debug\net8.0\Access  Modifires Encupsulation.pdb
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\bin\Debug\net8.0\Bogus.dll
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\Access  Modifires Encupsulation.csproj.AssemblyReference.cache
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\Access  .4D07B8AD.Up2Date
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\Access  Modifires Encupsulation.dll
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\refint\Access  Modifires Encupsulation.dll
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\Access  Modifires Encupsulation.pdb
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\Access  Modifires Encupsulation.genruntimeconfig.cache
+C:\Users\Classtime.PC_6_213_7\source\repos\Access  Modifires Encupsulation\Access  Modifires Encupsulation\obj\Debug\net8.0\ref\Access  Modifires Encupsulation.dll
